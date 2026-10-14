@@ -1,0 +1,40 @@
+{
+  "dataset_source": "Curated synthetic academic pairwise dataset (clearly marked as synthetic)",
+  "train_samples": 15,
+  "test_samples": 9,
+  "accuracy": 0.5556,
+  "precision": 0.5,
+  "recall": 0.5,
+  "f1_score": 0.5,
+  "confusion_matrix": [
+    [
+      3,
+      2
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "feature_names": [
+    "tfidf_cosine",
+    "token_jaccard",
+    "token_overlap_coef",
+    "length_ratio",
+    "shared_4gram_count_log",
+    "max_shared_phrase_len_log",
+    "char_3gram_similarity"
+  ],
+  "feature_coefficients": {
+    "tfidf_cosine": 0.40528091479199757,
+    "token_jaccard": 0.5908564808858108,
+    "token_overlap_coef": 0.6930419860495557,
+    "length_ratio": -0.5403918371744522,
+    "shared_4gram_count_log": 0.5417118513801362,
+    "max_shared_phrase_len_log": -0.01697895660953557,
+    "char_3gram_similarity": 0.6493618122142931
+  },
+  "intercept": 0.3526569047968771,
+  "split_method": "GroupShuffleSplit by source_prompt_id to prevent template/prompt leakage",
+  "notes": "Trained strictly on synthetic data for pipeline validation. Must NOT be interpreted as proven accuracy on real student submissions. Predictions are screening flags, never definitive proof of misconduct."
+}

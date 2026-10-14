@@ -1,0 +1,1 @@
+Breadth-First Search explores a graph level by level using a queue. In contrast, Depth-First Search explores deeply using a stack. The complexity is O(V + E).
